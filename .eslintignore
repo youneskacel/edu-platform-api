@@ -1,0 +1,3 @@
+src/providers/database/migrations/**.ts
+src/providers/database/migrations/tenanted/**.ts
+test/**/**.ts

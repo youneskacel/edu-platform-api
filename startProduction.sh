@@ -1,0 +1,2 @@
+yarn typeorm:run
+yarn start:prod
